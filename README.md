@@ -29,7 +29,7 @@ I work on **machine learning and computer vision**, with research in **biomedica
 |---|---|---|---|
 | 2026 | **Efficient Multi-Temporal Building Change Detection with Reduced-Rank Linear Attention** (first author) | VISAPP 2026, Marbella · [DOI](https://doi.org/10.5220/0014624000004084) | [RALA-ChangeFormer](https://github.com/ricardoamiel/RALA-ChangeFormer) |
 | 2026 | **Scaling Multi-Temporal Building Change Detection via Rank-Augmented Linear Attention Network: An Extended Benchmark Study** (first author) | Springer CCIS | [Journal extension](https://github.com/ricardoamiel/RALA-ChangeFormer-Journal-Extension) |
-| 2026 | **FINO**, a visual analytics system (co-author) | IEEE VIS 2026, Boston · [VAST Challenge](https://ieeevis.org/year/2026/program/content/f3ac2981-e781-41fb-aa4e-7e454a4f5085/) | [VAST_2026_RJJJ](https://github.com/Josroyal/VAST_2026_RJJJ) |
+| 2026 | **FINO**, a visual analytics system (co-author) | IEEE VIS 2026, Boston · [VAST Challenge](https://ieeevis.org/year/2026/program/content/f3ac2981-e781-41fb-aa4e-7e454a4f5085/) | [VAST_2026_RJJJ](https://github.com/Josroyal/VAST_2026_RJJJ) · [Video demo](https://www.youtube.com/watch?v=arlZhDuwq6I) |
 
 ## 🧪 Research projects
 
@@ -49,7 +49,7 @@ I work on **machine learning and computer vision**, with research in **biomedica
 | [Auditor ReAct](https://github.com/ricardoamiel/auditor-react) | Multi-agent LLM system (ReAct, FAISS, Qwen2.5 7B) that audits facts, maths and code, compared against naive RAG | [Live](https://ricardoamiel.github.io/auditor-react/) |
 | [DistilBERTtinho](https://github.com/ricardoamiel/DistillBERTtinho) | DistilBERT vs. BERT for text classification: how much of the teacher survives distillation after fine-tuning | [Live](https://ricardoamiel.github.io/DistillBERTtinho/) |
 | [CafeTrace](https://github.com/ricardoamiel/CafeTrace-UI) | Digital traceability passport for organic export coffee (Disrupton 2026) | [Live](https://ricardoamiel.github.io/CafeTrace-UI/) |
-| [Chaski](https://github.com/Freddyx14/chaski) | Cal Hacks 13.0 project | |
+| [Chaski](https://github.com/Freddyx14/chaski) | Quechua–Spanish medical interpreter for rural health workers, built at Cal Hacks 13.0 | [Video](https://www.youtube.com/watch?v=snPZEKGgJEc) · [Devpost](https://devpost.com/software/chaski-re3b8c) |
 
 ## 📊 Visual analytics & teaching
 
