@@ -21,7 +21,7 @@ I work on **machine learning and computer vision**, with research in **biomedica
 - 🔬 **Research Assistant** at GINIA, UTEC's AI research group
 - 🛠️ **AI & Computer Vision Engineer** at Misti AI: real-time camera alerts that reduced accidents by up to 50%
 - 🧑‍🏫 TA in Machine Learning, Computer Vision, Algorithms and Optimization at UTEC
-- 🏆 3rd place at Datafest 2026 (BCP–ESAN) · Selected for Cal Hacks 13.0 (UC Berkeley)
+- 🏆 Finalist, Frank Arnott Award (NGEA 2027) at PDAC, Toronto · 3rd place at Datafest 2026 (BCP–ESAN) · Selected for Cal Hacks 13.0 (UC Berkeley)
 
 ## 📄 Publications
 
@@ -45,7 +45,7 @@ I work on **machine learning and computer vision**, with research in **biomedica
 | Project | What it does | Demo |
 |---|---|---|
 | [Public procurement in Peru](https://github.com/ricardoamiel/Open-recruitment-in-Peru---DataMining) | Large-scale data mining on Peru's open contracting data: Spark, MinHash/LSH, entity resolution, graph clustering, anomaly detection and recommender systems | [Live](https://ricardoamiel.github.io/Open-recruitment-in-Peru---DataMining/) |
-| [CEOExplorer](https://github.com/ricardoamiel/Frank-Arnott-Prototype-Nevada) | Graph neural network prospectivity model for Carlin-type gold in northern Nevada, with an interactive map viewer | [Live](https://ricardoamiel.github.io/Frank-Arnott-Prototype-Nevada/) |
+| [CEOExplorer](https://github.com/ricardoamiel/Frank-Arnott-Prototype-Nevada) | Graph neural network prospectivity model for Carlin-type gold in northern Nevada, with an interactive map viewer. **Finalist, Frank Arnott Award (NGEA 2027), PDAC** | [Live](https://ricardoamiel.github.io/Frank-Arnott-Prototype-Nevada/) |
 | [Auditor ReAct](https://github.com/ricardoamiel/auditor-react) | Multi-agent LLM system (ReAct, FAISS, Qwen2.5 7B) that audits facts, maths and code, compared against naive RAG | [Live](https://ricardoamiel.github.io/auditor-react/) |
 | [DistilBERTtinho](https://github.com/ricardoamiel/DistillBERTtinho) | DistilBERT vs. BERT for text classification: how much of the teacher survives distillation after fine-tuning | [Live](https://ricardoamiel.github.io/DistillBERTtinho/) |
 | [CafeTrace](https://github.com/ricardoamiel/CafeTrace-UI) | Digital traceability passport for organic export coffee (Disrupton 2026) | [Live](https://ricardoamiel.github.io/CafeTrace-UI/) |
